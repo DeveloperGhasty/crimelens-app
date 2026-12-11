@@ -1,0 +1,16 @@
+# Local Python & Node dependencies (do NOT upload)
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+
+# Private API keys (add these in Render Environment Variables instead)
+backend/.env
+.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.log
+

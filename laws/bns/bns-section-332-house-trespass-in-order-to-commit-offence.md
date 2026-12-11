@@ -1,0 +1,25 @@
+---
+id: "BNS-332"
+act: "Bharatiya Nyaya Sanhita, 2023 (BNS)"
+section: "Section 332"
+ipc_equivalent: "Refer BNS-IPC comparative schedule"
+title: "House-trespass in order to commit offence"
+chapter: "Chapter XVII - OF OFFENCES AGAINST PROPERTY"
+topic: "Of criminal trespass"
+punishment_summary: "shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years. | punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years. | punishable with death, shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years."
+keywords: []
+---
+
+# BNS Section 332 — House-trespass in order to commit offence
+**Act:** Bharatiya Nyaya Sanhita, 2023 | **Legacy IPC Equivalent:** Refer BNS-IPC comparative schedule
+**Chapter XVII:** OF OFFENCES AGAINST PROPERTY (Of criminal trespass)
+
+## Statutory Text
+- Whoever commits house-trespass in order to the committing of any offence––
+- **(a)** punishable with death, shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine;
+- **(b)** punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine;
+- **(c)** punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine:
+- Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years.
+
+## Punishment & Procedural Classification
+- **Statutory Punishment Summary:** shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years. | punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years. | punishable with death, shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years.
