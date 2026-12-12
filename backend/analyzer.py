@@ -77,7 +77,16 @@ def _build_user_prompt(
     conditions: Dict[str, Any],
     retrieved_docs: List[Dict[str, Any]],
 ) -> str:
-    cond_lines = [f"- {k}: {v}" for k, v in conditions.items() if v not in (None, "", "unspecified", False)]
+    normalized_conditions = dict(conditions)
+    if normalized_conditions.get("offender_history") == "unknown_history":
+        normalized_conditions["offender_history"] = (
+            "first_time (offender history unknown — apply first-time offender baseline)"
+        )
+    cond_lines = [
+        f"- {k}: {v}"
+        for k, v in normalized_conditions.items()
+        if v not in (None, "", "unspecified", False)
+    ]
     cond_block = "\n".join(cond_lines) if cond_lines else "- No extra condition flags provided."
 
     doc_blocks = []

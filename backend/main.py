@@ -127,18 +127,21 @@ DEMO_SAMPLES = [
         },
     },
     {
-        "id": "non_crime_test",
-        "label": "Out-of-Scope Test ('No match found' Check)",
-        "statement": "Can you give me a recipe for masala chai and tips for growing tomatoes on a balcony?",
+        "id": "upi_scam",
+        "label": "Online UPI Bank Impersonation Scam (₹18,500)",
+        "statement": (
+            "An unknown caller pretended to be a bank manager in Bengaluru and tricked Meena Nair "
+            "into sharing an OTP, transferring Rs. 18,500 from her bank account via UPI without consent."
+        ),
         "conditions": {
-            "intent": "unspecified",
-            "weapon_used": "none",
+            "intent": "intentional_premeditated",
+            "weapon_used": "digital_document",
             "injury_severity": "none",
             "victim_category": "adult_civilian",
-            "offender_history": "first_time",
-            "property_value": "not_applicable",
+            "offender_history": "unknown_history",
+            "property_value": "5000_to_1lakh",
             "group_size": "individual",
-            "additional_context": "",
+            "additional_context": "Money was transferred fraudulently through impersonation.",
         },
     },
 ]

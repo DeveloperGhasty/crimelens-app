@@ -215,7 +215,7 @@ class LawRetriever:
 
         if group_size == "five_or_more":
             expansions.append("five or more persons mob lynching unlawful assembly rioting dacoity")
-        if prop_val == "under_5000" and history == "first_time":
+        if prop_val == "under_5000" and history in ("first_time", "unknown_history"):
             expansions.append("less than five thousand rupees first time community service petty theft")
 
         return " ".join(expansions)

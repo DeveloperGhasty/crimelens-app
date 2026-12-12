@@ -15,7 +15,7 @@ const SHORT_SAMPLE_TITLES = {
   petty_theft: "Petty Theft (<₹5k)",
   grievous_weapon: "Rod Assault (Fracture)",
   hit_and_run: "Hit & Run (Fatal)",
-  non_crime_test: "Non-Crime Test",
+  upi_scam: "UPI Bank Scam",
 };
 
 export default function CaseInputForm({
@@ -162,6 +162,7 @@ export default function CaseInputForm({
                     onChange={(e) => updateCond("offender_history", e.target.value)}
                   >
                     <option value="first_time">First-Time Offender (no prior record)</option>
+                    <option value="unknown_history">Don&apos;t know offender history</option>
                     <option value="repeat_offender">Repeat Offender (previously convicted)</option>
                   </select>
                 </div>

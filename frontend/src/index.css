@@ -495,7 +495,9 @@ textarea:user-invalid {
 
 .punishment-hero-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
   gap: 0.65rem;
   margin-bottom: 0.65rem;
 }
@@ -731,15 +733,14 @@ textarea:user-invalid {
   }
 }
 
-/* Navbar Settings Button & Modal */
+/* Navbar Settings Icon Button & Modal */
 .settings-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.38rem;
-  font: inherit;
-  font-size: 0.77rem;
-  font-weight: 600;
-  padding: 0.38rem 0.85rem;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
   border-radius: 999px;
   background: #ffffff;
   border: 1px solid var(--border-strong);
@@ -917,3 +918,44 @@ textarea:user-invalid {
   font-weight: 600;
   color: var(--text);
 }
+
+/* Per-Section Copy Buttons */
+.card-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.card-head-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.34rem 0.72rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.section-copy-btn:hover {
+  background: #eff6ff;
+  border-color: rgba(37, 99, 235, 0.38);
+  color: var(--primary);
+}
+
+

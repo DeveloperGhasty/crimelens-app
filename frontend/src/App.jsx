@@ -170,10 +170,10 @@ export default function App() {
             type="button"
             className="settings-btn"
             onClick={() => setSettingsOpen(true)}
+            title="API Key Settings"
             aria-label="Open API Key Settings"
           >
-            <Settings size={14} aria-hidden="true" />
-            API Settings
+            <Settings size={16} aria-hidden="true" />
           </button>
         </div>
       </header>
